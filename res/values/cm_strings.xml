@@ -35,6 +35,22 @@
     <!-- Black theme for dark mode -->
     <string name="berry_black_theme_title">Pure black</string>
     <string name="berry_black_theme_summary">Pure black background for dark theme</string>
+    <string name="berry_black_theme_off">Off</string>
+    <string name="berry_black_theme_grey_cards">Black background, grey cards</string>
+    <string name="berry_black_theme_outlined">Black with lifted, outlined cards</string>
+    <string name="berry_black_theme_pixels_off">Pixels off everywhere</string>
+    <string-array name="berry_black_theme_entries" translatable="false">
+        <item>@string/berry_black_theme_off</item>
+        <item>@string/berry_black_theme_grey_cards</item>
+        <item>@string/berry_black_theme_outlined</item>
+        <item>@string/berry_black_theme_pixels_off</item>
+    </string-array>
+    <string-array name="berry_black_theme_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
 
     <!-- Device Info screen. LineageOS legal. -->
     <string name="lineagelicense_title">LineageOS legal</string>
